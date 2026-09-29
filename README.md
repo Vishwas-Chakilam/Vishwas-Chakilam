@@ -14,8 +14,8 @@
 
 
 🚀 **About Me**  
-🎓 Fourth-year CSE (Data Science) student at IARE, Hyderabad.<br>
-🔍 Passionate about Data Science, Web Development & Machine Learning <br> 
+🎓 CSE (Data Science) Graduate from IARE, Hyderabad. <br>
+💻 **AI Engineer** | Passionate about Data Science, Web Development & Machine Learning <br> 
 💡 Currently working on **Artificial Intelligence**  <br>
 🤝 Open to collaborations in **ML, Data Science, and Full-Stack Development**  <br>
 
