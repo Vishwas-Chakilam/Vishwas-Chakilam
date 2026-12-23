@@ -49,12 +49,3 @@ One test I’m exploring with Promptfoo is whether an agent will ask for approva
 [X](https://x.com/vishwas_072) · [LeetCode](https://leetcode.com/Vishwas-1)
 
 </details>
-
-<!-- Uncomment after .github/workflows/snake.yml runs once on GitHub:
-<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vishwas-Chakilam/Vishwas-Chakilam/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vishwas-Chakilam/Vishwas-Chakilam/output/github-snake-light.svg">
-  <img alt="Contribution graph snake" src="https://raw.githubusercontent.com/Vishwas-Chakilam/Vishwas-Chakilam/output/github-snake-dark.svg">
-</picture>
--->
