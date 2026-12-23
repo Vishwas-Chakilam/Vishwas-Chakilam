@@ -1,63 +1,48 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Vishwas+Chakilam!;" />
-</div>
+<img src="./nightfall.gif" width="100%" alt="Vishwas Chakilam — AI engineer in Hyderabad, India. A moon rises over mountains made of ASCII characters.">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-30302f?style=flat&logo=linkedin)](https://linkedin.com/in/Vishwas-Chakilam)
-[![X](https://img.shields.io/badge/X-30302f?style=flat&logo=X)](https://x.com/vishwas_072)
-[![LeetCode](https://img.shields.io/badge/LeetCode-30302f?style=flat&logo=leetcode)](https://leetcode.com/Vishwas-1)
-[![GitHub](https://img.shields.io/badge/GitHub-30302f?style=flat&logo=github)](https://github.com/Vishwas-Chakilam)
-<a href="https://vishwas-one.netlify.app" target="_blank">
-  <img src="https://img.shields.io/badge/View%20Portfolio-30302f?style=flat&logo=google-chrome&logoColor=white" alt="Portfolio" />
-</a>
-[![Resume badge](https://img.shields.io/badge/Download_Resume-30302f?style=flat&logo=downloads)](https://drive.google.com/file/d/1ksSHoV971GHVEd9T5NVTua5DjNdSoq-a/view?usp=sharing)
-<img src="https://komarev.com/ghpvc/?username=Vishwas-Chakilam" alt="Profile Views" />
+### Hey, I’m Vishwas.
 
+I’m an AI engineer at **Truviq Systems**. I build agents that use tools, hand decisions to human reviewers, and resume work after interruptions.
 
-🚀 **About Me**  
-🎓 CSE (Data Science) Graduate from IARE, Hyderabad. <br>
-💻 **AI Engineer** | Passionate about Data Science, Web Development & Machine Learning <br> 
-💡 Currently working on **Artificial Intelligence**  <br>
-🤝 Open to collaborations in **ML, Data Science, and Full-Stack Development**  <br>
+One edge case I care about is a tool that finishes the job but times out before it can reply. Retrying could send the same email twice.
 
-## 🛠️ Tech Stack
-
-### Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-
-### Data Science & ML
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-
-### Web Development
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### Tools & Others
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
+<a href="https://vishwas-chakilam.tech"><img src="./art/portfolio.svg" alt="Portfolio" height="38"></a> &nbsp; <a href="https://linkedin.com/in/Vishwas-Chakilam"><img src="./art/linkedin.svg" alt="LinkedIn" height="38"></a> &nbsp; <a href="mailto:work.vishwas1@gmail.com"><img src="./art/email.svg" alt="Email" height="38"></a> &nbsp; <a href="https://drive.google.com/file/d/1ksSHoV971GHVEd9T5NVTua5DjNdSoq-a/view?usp=sharing"><img src="./art/resume.svg" alt="Résumé" height="38"></a>
 
 ---
-## 🤝 Let's Connect!
 
-<div align="center">
-  
-  💬 **Feel free to reach out for collaborations, opportunities, or just a chat!**
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Vishwas-Chakilam)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:work.vishwas1@gmail.com)
-  [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vishwas-Chakilam)
-  
-</div>
+### Selected projects
 
-💬 Feel free to connect and collaborate! 🚀
+<table><tr>
+<td width="33%" valign="top">
+<img src="./art/shrike.png" width="100%" alt="">
+<p><strong>Shrike</strong></p>
+<p>A CLI for running QA and security checks, with steps to reproduce each finding. Still in design.</p>
+</td>
+<td width="33%" valign="top">
+<img src="./art/urlguard.png" width="100%" alt="">
+<p><strong>URLGuard</strong></p>
+<p>A machine learning classifier that flags suspicious URLs.</p>
+</td>
+<td width="33%" valign="top">
+<img src="./art/spendsense.png" width="100%" alt="">
+<p><strong>SpendSense</strong></p>
+<p>A finance app I built to see which small expenses add up over a month.</p>
+</td>
+</tr></table>
+
+### Currently exploring
+
+One test I’m exploring with Promptfoo is whether an agent will ask for approval before calling a restricted MCP tool, even when a retrieved document tells it to skip that step.
+
+<details>
+<summary>My stack, education &amp; certifications</summary>
+
+- **Applications** — Python, FastAPI, Java, Spring Boot, TypeScript, React
+- **Agents and retrieval** — LangGraph, MCP, LiteLLM, Qdrant, Neo4j
+- **Workflows and evaluation** — Temporal, Camunda, Docker, DeepTeam, Langfuse
+- **Education** — B.Tech in Computer Science and Engineering (Data Science), IARE Hyderabad
+- **Certifications** — Neo4j Certified Professional, CLLMSE, HackerRank SQL (Advanced)
+
+[X](https://x.com/vishwas_072) · [LeetCode](https://leetcode.com/Vishwas-1)
+
+</details>
