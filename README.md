@@ -17,19 +17,16 @@ One edge case I care about is a tool that finishes the job but times out before 
 <img src="./art/shrike.png" width="100%" alt="Shrike">
 <p><strong>Shrike</strong></p>
 <p>A CLI for running QA and security checks, with steps to reproduce each finding. Still in design.</p>
-<p><sub>CLI · Security · In design</sub></p>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Vishwas-Chakilam/DataFlow-AI"><img src="./art/dataflow.png" width="100%" alt="DataFlowAI"></a>
 <p><strong><a href="https://github.com/Vishwas-Chakilam/DataFlow-AI">DataFlowAI</a></strong></p>
 <p>Turns messy tables into checked findings and tested models. Runs on your own servers, with an assistant that plans the work and keeps the evidence.</p>
-<p><sub>TypeScript · Temporal · MIT</sub></p>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Vishwas-Chakilam/ReinforcedTraffic"><img src="./art/reinforcedtraffic.png" width="100%" alt="ReinforcedTraffic"></a>
 <p><strong><a href="https://github.com/Vishwas-Chakilam/ReinforcedTraffic">ReinforcedTraffic</a></strong></p>
 <p>Compares a DQN policy against three signal controllers on a SUMO simulation of Hitech City Junction in Hyderabad, with side-by-side replays.</p>
-<p><sub>Python · SUMO · DQN · MIT</sub></p>
 </td>
 </tr></table>
 
