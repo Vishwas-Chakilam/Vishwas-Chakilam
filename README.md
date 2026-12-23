@@ -19,14 +19,14 @@ One edge case I care about is a tool that finishes the job but times out before 
 <p>A CLI for running QA and security checks, with steps to reproduce each finding. Still in design.</p>
 </td>
 <td width="33%" valign="top">
-<img src="./art/urlguard.png" width="100%" alt="">
-<p><strong>URLGuard</strong></p>
-<p>A machine learning classifier that flags suspicious URLs.</p>
+<img src="./art/dataflow.png" width="100%" alt="">
+<p><strong><a href="https://github.com/Vishwas-Chakilam/DataFlow-AI">DataFlowAI</a></strong></p>
+<p>Turns messy tables into checked findings and tested models. Runs on your own servers, with an assistant that plans the work and keeps the evidence.</p>
 </td>
 <td width="33%" valign="top">
-<img src="./art/spendsense.png" width="100%" alt="">
-<p><strong>SpendSense</strong></p>
-<p>A finance app I built to see which small expenses add up over a month.</p>
+<img src="./art/reinforcedtraffic.png" width="100%" alt="">
+<p><strong><a href="https://github.com/Vishwas-Chakilam/ReinforcedTraffic">ReinforcedTraffic</a></strong></p>
+<p>Compares a DQN policy against three signal controllers on a SUMO simulation of Hitech City Junction in Hyderabad, with side-by-side replays.</p>
 </td>
 </tr></table>
 
